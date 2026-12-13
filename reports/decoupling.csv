@@ -1,0 +1,92 @@
+country,co2_change_pct,gdp_change_pct,decoupled
+Ukraine,-54.4,-22.6,False
+Greece,-49.4,-6.7,False
+Syria,-46.6,-59.6,False
+United Kingdom,-45.6,21.0,True
+Portugal,-41.7,16.3,True
+Spain,-37.1,20.5,True
+Italy,-32.8,5.3,True
+Romania,-32.5,106.8,True
+Sweden,-30.4,39.4,True
+Belgium,-29.3,28.6,True
+France,-29.3,19.3,True
+Netherlands,-28.8,32.4,True
+Venezuela,-26.1,-61.0,False
+North Korea,-24.9,-5.2,False
+Czechia,-24.4,52.2,True
+Germany,-22.7,32.7,True
+Japan,-20.0,7.3,True
+United States,-17.3,32.8,True
+Cuba,-16.7,58.4,True
+Canada,-4.7,34.4,True
+Yemen,-3.9,-32.2,False
+Poland,-2.4,106.6,True
+Uzbekistan,-0.9,180.6,True
+Mexico,0.3,42.5,False
+Australia,0.7,60.0,False
+South Africa,1.5,53.9,False
+Taiwan,2.7,75.9,False
+Russia,7.0,60.1,False
+Zimbabwe,13.6,40.4,False
+Jordan,14.0,90.1,False
+Argentina,16.0,42.2,False
+Azerbaijan,20.3,173.9,False
+South Korea,21.7,61.6,False
+Thailand,26.9,52.1,False
+Ecuador,27.0,55.2,False
+Nigeria,28.3,135.5,False
+Brazil,31.9,49.7,False
+Chile,34.9,61.3,False
+Tunisia,35.4,44.2,False
+Kazakhstan,38.2,109.8,False
+Angola,40.1,204.7,False
+Sri Lanka,41.6,89.6,False
+Egypt,46.8,143.3,False
+Saudi Arabia,55.2,137.2,False
+Guatemala,56.0,80.7,False
+Morocco,56.1,78.7,False
+Malaysia,57.0,119.5,False
+Pakistan,57.5,105.7,False
+Cameroon,58.8,103.9,False
+Haiti,60.2,32.5,False
+Colombia,62.1,88.5,False
+Turkey,66.2,134.5,False
+Iran,66.2,73.0,False
+Dominican Republic,72.0,162.7,False
+Honduras,74.0,79.5,False
+Algeria,74.9,82.3,False
+Bolivia,89.4,93.6,False
+United Arab Emirates,91.3,197.1,False
+China,97.7,213.5,False
+Iraq,100.3,208.7,False
+Peru,101.9,109.0,False
+Cote d'Ivoire,103.5,163.0,False
+Philippines,106.6,137.7,False
+Malawi,110.3,111.1,False
+Indonesia,113.1,137.3,False
+Guinea,130.6,135.4,False
+India,138.8,179.2,False
+Madagascar,140.9,66.9,False
+Kenya,140.9,145.3,False
+Democratic Republic of Congo,150.2,202.7,False
+Senegal,153.8,106.7,False
+Benin,155.5,126.4,False
+Myanmar,174.3,104.9,False
+Chad,181.7,98.6,False
+Bangladesh,182.4,206.2,False
+Uganda,203.6,149.2,False
+Ghana,234.2,168.4,False
+Vietnam,234.4,169.8,False
+Ethiopia,257.3,338.0,False
+Rwanda,261.9,172.0,False
+Tanzania,271.7,224.9,False
+Tajikistan,332.0,206.9,False
+Zambia,343.3,183.9,False
+Niger,347.4,152.6,False
+Afghanistan,368.5,109.9,False
+Mali,379.1,82.9,False
+Nepal,391.0,106.9,False
+Burundi,437.9,78.4,False
+Burkina Faso,443.2,110.4,False
+Mozambique,447.1,52.2,False
+Cambodia,851.0,128.8,False
